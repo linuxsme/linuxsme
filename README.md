@@ -7,7 +7,7 @@
 Practical, tested guides and open-source tools for Linux, cloud, automation and AI.
 
 [![Website](https://img.shields.io/badge/Website-linuxsme.com-0ea5e9.svg)](https://linuxsme.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-@linuxsme1776-ff0000.svg)](https://www.youtube.com/@linuxsme1776)
+[![YouTube](https://img.shields.io/badge/YouTube-@linuxsme-ff0000.svg)](https://www.youtube.com/@linuxsme)
 [![GitHub](https://img.shields.io/badge/GitHub-linuxsme-181717.svg)](https://github.com/linuxsme)
 
 </div>
@@ -31,4 +31,4 @@ A portable Windows 11 tray app: 57 minutes of focused work, then a 17-minute ful
 ## Connect
 
 - Website: https://linuxsme.com/
-- YouTube: https://www.youtube.com/@linuxsme1776
+- YouTube: https://www.youtube.com/@linuxsme
