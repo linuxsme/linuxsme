@@ -25,6 +25,7 @@ Practical, tested guides and open-source tools for Linux, cloud, automation and 
 ### LinuxSME
 
 https://github.com/linuxsme/linuxsme.com
+https://github.com/linuxsme/linuxsme.com/tree/main/projects
 
 ## Connect
 
