@@ -22,11 +22,9 @@ Practical, tested guides and open-source tools for Linux, cloud, automation and 
 
 ## Open-source project
 
-### LinuxSME Break Reminder
+### LinuxSME
 
-A portable Windows 11 tray app: 57 minutes of focused work, then a 17-minute full-screen break overlay. C# WinForms, no admin, MIT licensed.
-
-[Repository](https://github.com/linuxsme/linuxsme-break-reminder) · [Download portable ZIP](https://filestore.hometunnel.org/posts/2026/12/31/break-reminder-v1/LinuxSME-BreakReminder-v1.0.0-portable.zip)
+https://github.com/linuxsme/linuxsme.com
 
 ## Connect
 
