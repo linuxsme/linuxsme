@@ -24,10 +24,10 @@ Practical, tested guides and open-source tools for Linux, cloud, automation and 
 
 ### LinuxSME
 
-https://github.com/linuxsme/linuxsme.com
-https://github.com/linuxsme/linuxsme.com/tree/main/projects
+- [LinuxSME Post Index](https://github.com/linuxsme/linuxsme.com)
+- [LinuxSME Projects](https://github.com/linuxsme/linuxsme.com/tree/main/projects)
 
 ## Connect
 
-- Website: https://linuxsme.com/
-- YouTube: https://www.youtube.com/@linuxsme
+- Website: [linuxsme.com](https://linuxsme.com/)
+- YouTube: [@linuxsme](https://www.youtube.com/@linuxsme)
